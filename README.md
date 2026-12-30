@@ -36,25 +36,3 @@ When ready, execute the workflows directly on `fal` using the connector.
 After you set up a workflow, and made sure it is working properly. You can generate a
 "fal format" using `Save as fal format` button. Then you can post the generated JSON
 to `https://fal.run/fal-ai/comfy-server` to execute it and obtain the results.
-
-## Citing this fork
-
-For the original work, please cite [badayvedat/ComfyUI-fal-Connector](https://github.com/badayvedat/ComfyUI-fal-Connector) and follow its citation instructions. Use the entry below to identify this fork.
-
-Fork maintained by [Gökay Aydoğan](https://www.researchgate.net/profile/Goekay-Aydogan-2) at [fal.ai](https://fal.ai) ([ORCID](https://orcid.org/0000-0002-2343-9433) · [gokay@fal.ai](mailto:gokay@fal.ai)).
-
-<details>
-<summary>📚 <i>BibTeX</i></summary>
-
-```bibtex
-@misc{aydogan2024comfyuifalconnector,
-  author       = {{badayvedat/ComfyUI-fal-Connector contributors} and Gökay Aydoğan},
-  title        = {{ComfyUI-fal-Connector (gokayfem fork of badayvedat/ComfyUI-fal-Connector)}},
-  year         = {2024},
-  howpublished = {\url{https://github.com/gokayfem/ComfyUI-fal-Connector}},
-  note         = {GitHub fork of badayvedat/ComfyUI-fal-Connector, maintained by gokayfem},
-  url          = {https://github.com/gokayfem/ComfyUI-fal-Connector}
-}
-```
-
-</details>
